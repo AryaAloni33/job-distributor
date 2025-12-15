@@ -1,0 +1,15 @@
+{
+  "name": "job-distributor",
+  "version": "1.0.0",
+  "description": "WIP background job distributor using Node.js and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "worker": "node worker.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "mongoose": "^8.20.2"
+  }
+}
